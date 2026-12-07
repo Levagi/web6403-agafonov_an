@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книги - Библиотека</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="books.js" defer></script>
+</head>
+<body>
+    <header id="header"><h1>Библиотека</h1><p>Книги для учёбы и отдыха</p></header>
+    <nav><a href="index.html">Главная</a><a href="books.html">Книги</a><a href="contacts.html">Контакты</a><a href="register.html">Запись в библиотеку</a></nav>
+    <main>
+<h2>Каталог книг</h2>
+<p>Пример книг, доступных в нашей учебной библиотеке.</p>
+<section class="book-grid" aria-label="Подборка книг">
+    <article class="book-card"><span class="genre">Повесть</span><h3>Капитанская дочка</h3><p>А. С. Пушкин</p><p>История о чести, выборе и верности.</p></article>
+    <article class="book-card"><span class="genre">Поэма</span><h3>Мцыри</h3><p>М. Ю. Лермонтов</p><p>Поэма о свободе и поиске своего пути.</p></article>
+    <article class="book-card"><span class="genre">Роман</span><h3>Отцы и дети</h3><p>И. С. Тургенев</p><p>Роман о столкновении поколений и взглядов.</p></article>
+</section>
+<p id="books-status" role="status">Загрузка книг…</p>
+<button type="button" id="refresh-books">Обновить таблицу</button>
+<p>Таблица обновляется автоматически каждые 5 минут.</p>
+<div class="table-wrap">
+<table>
+<caption>Книги в каталоге</caption>
+<thead><tr><th scope="col">Название</th><th scope="col">Автор</th><th scope="col">Год</th><th scope="col">Экземпляры</th></tr></thead>
+<tbody id="books-body"></tbody></table>
+</div>
+    </main>
+    <footer><p>Учебный сайт · Лабораторная работа №5</p></footer>
+</body>
+</html>
